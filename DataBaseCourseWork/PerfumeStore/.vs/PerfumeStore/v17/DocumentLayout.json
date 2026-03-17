@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\controllers\\perfumescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\controllers\\perfumescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\models\\perfumestorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\perfumestorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|c:\\users\\oleksandr\\desktop\\perfumestorecoursework\\perfumestore\\perfumestore\\views\\perfumes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F48749D-7483-48FD-B3B7-F9679E50825C}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\perfumes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Order.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:18:31.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:18:30.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Category.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:18:29.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Brand.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:18:28.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PerfumeStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:17:49.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T19:17:00.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T19:16:58.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T19:16:56.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T19:16:54.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PerfumesController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Controllers\\PerfumesController.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Controllers\\PerfumesController.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Controllers\\PerfumesController.cs",
+              "RelativeToolTip": "PerfumeStore\\Controllers\\PerfumesController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwEIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:01:35.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PerfumeStoreContext.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\PerfumeStoreContext.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\PerfumeStoreContext.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\PerfumeStoreContext.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\PerfumeStoreContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:18:34.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Models\\Review.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:18:40.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Program.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Program.cs",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Program.cs",
+              "RelativeToolTip": "PerfumeStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:01:25.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Views\\Perfumes\\Details.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Perfumes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Oleksandr\\Desktop\\PerfumeStoreCourseWork\\PerfumeStore\\PerfumeStore\\Views\\Perfumes\\Details.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Perfumes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T19:05:41.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

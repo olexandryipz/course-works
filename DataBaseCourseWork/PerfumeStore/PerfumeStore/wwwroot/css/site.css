@@ -1,0 +1,46 @@
+﻿:root {
+    --luxury-gold: #D4AF37;
+    --dark-onyx: #1a1a1a;
+    --soft-white: #f8f9fa;
+}
+
+body {
+    background-color: var(--soft-white);
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+    background-color: var(--dark-onyx) !important;
+    border-bottom: 2px solid var(--luxury-gold);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--luxury-gold) !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+.btn-luxury {
+    background-color: var(--dark-onyx);
+    color: var(--luxury-gold);
+    border: 1px solid var(--luxury-gold);
+    border-radius: 0;
+    transition: 0.3s;
+}
+
+    .btn-luxury:hover {
+        background-color: var(--luxury-gold);
+        color: var(--dark-onyx);
+    }

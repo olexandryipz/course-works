@@ -1,0 +1,50 @@
+﻿@model IEnumerable<PerfumeStore.Models.Perfume>
+
+@{
+    ViewData["Title"] = "Топ-5 Бестселерів";
+    var salesData = ViewBag.SalesData as Dictionary<int, int>;
+    int rank = 1;
+}
+
+<div class="container mt-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold" style="color: #D4AF37; font-family: 'Playfair Display', serif;">
+            <i class="bi bi-trophy-fill"></i> Топ-5 Бестселерів
+        </h1>
+        <p class="text-muted">Аромати, які найчастіше обирають наші клієнти</p>
+        <div class="mx-auto" style="width: 60px; height: 3px; background-color: #D4AF37;"></div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-5 g-4 justify-content-center">
+        @foreach (var item in Model)
+        {
+            string badgeColor = rank == 1 ? "bg-warning text-dark" : (rank == 2 ? "bg-secondary text-white" : (rank == 3 ? "bg-danger text-white" : "bg-dark text-white"));
+
+            <div class="col">
+                <div class="card h-100 shadow border-0 position-relative" style="border-radius: 15px; border-top: 3px solid #D4AF37 !important;">
+
+                    <div class="position-absolute top-0 start-50 translate-middle badge rounded-pill @badgeColor fs-5 shadow" style="z-index: 2;">
+                        #@rank
+                    </div>
+
+                    <img src="/images/@(item.Name.ToLower().Replace(" ", "")).jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=500'"
+                         class="card-img-top pt-3 px-3" style="border-radius: 15px 15px 0 0; height: 200px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">@item.Name</h6>
+                        <small class="text-muted d-block mb-2">@item.Brand.Name</small>
+                        <h5 class="text-primary mb-3">@item.Price.ToString("N2") ₴</h5>
+
+                        <div class="alert alert-light py-1 px-2 mb-3" style="font-size: 0.85rem;">
+                            <i class="bi bi-cart-check-fill text-success"></i> Куплено разів: <strong>@(salesData != null && salesData.ContainsKey(item.PerfumeId) ? salesData[item.PerfumeId] : 0)</strong>
+                        </div>
+
+                        <a asp-action="Details" asp-route-id="@item.PerfumeId" class="btn btn-sm btn-dark w-100">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+            rank++;
+        }
+    </div>
+</div>

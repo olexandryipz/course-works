@@ -1,0 +1,168 @@
+﻿@model PerfumeStore.Models.Perfume
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container mt-5">
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show shadow-sm" role="alert" style="border-left: 5px solid #D4AF37;">
+            <strong>Успіх!</strong> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show shadow-sm" role="alert" style="border-left: 5px solid #dc3545;">
+            <strong>Помилка!</strong> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <div class="card shadow-lg border-0 mb-5" style="border-radius: 15px; overflow: hidden;">
+        <div class="row g-0">
+            <div class="col-md-5">
+                <img src="/images/@(Model.Name.ToLower().Replace(" ", "")).jpg"
+                     onerror="this.src='https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=500'"
+                     class="img-fluid h-100 w-100" style="object-fit: cover; min-height: 400px;" alt="@Model.Name">
+            </div>
+            <div class="col-md-7">
+                <div class="card-body p-5">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="text-uppercase mb-0" style="color: #D4AF37; letter-spacing: 2px;">@Model.Brand.Name</h6>
+                        <span class="badge bg-dark">@Model.Category.Name</span>
+                    </div>
+                    <h1 class="display-5 fw-bold mb-4" style="font-family: 'Playfair Display', serif;">@Model.Name</h1>
+
+                    <h2 class="text-primary mb-4">@Model.Price.ToString("N2") ₴</h2>
+
+                    @if (!string.IsNullOrEmpty(Model.Description))
+                    {
+                        <p class="lead mb-4 text-secondary" style="font-size: 1.1rem; font-style: italic;">"@Model.Description"</p>
+                    }
+
+                    <div class="mb-4">
+                        <p class="text-muted"><i class="bi bi-droplet-fill" style="color: #D4AF37;"></i> Об'єм: <strong>@Model.Volume мл</strong></p>
+                        <p class="text-muted"><i class="bi bi-box-seam-fill" style="color: #D4AF37;"></i> Залишок на складі: <strong>@(Model.StockQuantity) шт.</strong></p>
+                    </div>
+
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <div class="card mt-3 mb-4 border-success bg-light shadow-sm">
+                            <div class="card-body py-3">
+                                <form asp-action="Restock" asp-controller="Perfumes" method="post" class="d-flex align-items-center gap-3">
+                                    <input type="hidden" name="perfumeId" value="@Model.PerfumeId" />
+                                    <span class="badge bg-success fs-6">Адмін-панель</span>
+                                    <label for="addedQuantity" class="form-label mb-0 fw-bold text-success">Нова партія (шт):</label>
+                                    <input type="number" id="addedQuantity" name="addedQuantity" class="form-control" style="width: 100px;" value="10" min="1">
+                                    <button type="submit" class="btn btn-success fw-bold">Поповнити склад</button>
+                                </form>
+                            </div>
+                        </div>
+                    }
+
+                    <hr class="mb-4">
+
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <form asp-action="Buy" asp-controller="Perfumes" method="post" class="row g-3 align-items-center">
+                            <input type="hidden" name="perfumeId" value="@Model.PerfumeId" />
+                            <div class="col-auto">
+                                <label for="quantity" class="col-form-label fw-bold">Кількість:</label>
+                            </div>
+                            <div class="col-auto">
+                                <input type="number" id="quantity" name="quantity" class="form-control" value="1" min="1" max="100" style="width: 80px;">
+                            </div>
+                            <div class="col-auto">
+                                <button type="submit" class="btn btn-lg text-dark fw-bold px-5" style="background-color: #D4AF37;">Купити зараз</button>
+                            </div>
+                        </form>
+                    }
+                    else
+                    {
+                        <div class="alert alert-secondary border-0 border-start border-4 border-warning">
+                            Щоб зробити замовлення, будь ласка, <a asp-area="Identity" asp-page="/Account/Login" class="alert-link text-decoration-none">увійдіть в акаунт</a> або <a asp-area="Identity" asp-page="/Account/Register" class="alert-link text-decoration-none">зареєструйтеся</a>.
+                        </div>
+                    }
+
+                    <hr class="mt-5 mb-4">
+
+                    <h3 class="mb-4" style="font-family: 'Playfair Display', serif; color: #D4AF37;">Відгуки покупців</h3>
+
+                    <div class="card bg-light border-0 mb-4 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="mb-3">Залишити свій відгук</h5>
+                            <form asp-action="AddReview" asp-controller="Perfumes" method="post">
+                                <input type="hidden" name="perfumeId" value="@Model.PerfumeId" />
+
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Ваше ім'я</label>
+                                        <input type="text" name="authorName" class="form-control" placeholder="Наприклад, Олена" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Оцінка</label>
+                                        <select name="rating" class="form-select">
+                                            <option value="5">⭐⭐⭐⭐⭐ (Відмінно)</option>
+                                            <option value="4">⭐⭐⭐⭐ (Добре)</option>
+                                            <option value="3">⭐⭐⭐ (Нормально)</option>
+                                            <option value="2">⭐⭐ (Погано)</option>
+                                            <option value="1">⭐ (Жахливо)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Коментар</label>
+                                        <textarea name="comment" class="form-control" rows="3" placeholder="Що ви думаєте про цей аромат?" required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-dark" style="background-color: #1a1a1a;">Надіслати відгук</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    @{
+                        var reviews = ViewBag.Reviews as IEnumerable<PerfumeStore.Models.Review>;
+                    }
+
+                    @if (reviews != null && reviews.Any())
+                    {
+                        <div class="list-group list-group-flush">
+                            @foreach (var review in reviews)
+                            {
+                                <div class="list-group-item bg-transparent px-0 py-3">
+                                    <div class="d-flex w-100 justify-content-between mb-1">
+                                        <h6 class="mb-0 fw-bold">@review.AuthorName</h6>
+                                        <small class="text-muted">@review.CreatedAt.ToString("dd.MM.yyyy HH:mm")</small>
+                                    </div>
+                                    <div class="mb-2">
+                                        @for (int i = 0; i < review.Rating; i++)
+                                        {
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        }
+                                        @for (int i = review.Rating; i < 5; i++)
+                                        {
+                                            <i class="bi bi-star text-warning"></i>
+                                        }
+                                    </div>
+                                    <p class="mb-0">@review.Comment</p>
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted fst-italic">Поки що немає відгуків. Будьте першим!</p>
+                    }
+
+                    <div class="mt-4 pt-3 text-center">
+                        <a asp-action="Index" class="text-decoration-none text-secondary"><i class="bi bi-arrow-left"></i> Повернутися до колекції</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
